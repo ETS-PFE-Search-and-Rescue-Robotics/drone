@@ -8,7 +8,13 @@ La plupart des outils de ModalAI utilisent adb pour se connecter au drone. Ainsi
 
 Une fois connecté au drone via adb, il est possible de le configurer pour se connecter à un réseau internet existant ou pour qu'il agisse en tant que routeur et fournisse son propre réseau. S'il est nécessaire de faire des mises à jours de systèmes sur le drone via apt-get, il faut que le drone soit connecté à un réseau existant pour avoir accès à l'internet. Pour configurer le wifi du drone, il suffit de suivre les étapes décrites ici : https://docs.modalai.com/voxl-2-wifi-setup/#configure-and-connect-in-station-mode. À noter qu'il existe deux modes, "Station", qui permet au drone de se connecter à un réseau, et "SoftAP", qui permet au drone d'agir comme routeur. 
 
-Le drone permet aussi de se connecter en ssh. Le nom d'utilisateur est root et le mot de passe par défaut est oelinux123. 
+Le drone permet aussi de se connecter en ssh. Le nom d'utilisateur est `root` et le mot de passe par défaut est `oelinux123`.
+
+Sur le réseau Wi-Fi du laboratoire :
+- **Réseau (SSID) :** `ETS_5G_Platform`
+- **Mot de passe Wi-Fi :** `ets5GA3434`
+- **SSH :** `ssh root@192.168.0.199` (mot de passe : `oelinux123`)
+- **Rappel matériel :** installer les hélices avec le texte vers le haut (*hélice text side up*). 
 
 ## Installation nouvelle version / reset à zéro
 

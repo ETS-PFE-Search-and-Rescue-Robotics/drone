@@ -3,6 +3,7 @@
 > [!CAUTION]
 > - **Do not update the drone**, as it may break the existing code.
 > - **Never connect the battery and wall power simultaneously.**
+> - **Mount propellers with the text side facing up** (*hélice text side up*).
 
 ## First Connection
 
