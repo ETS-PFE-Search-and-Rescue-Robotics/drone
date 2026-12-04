@@ -169,7 +169,8 @@ class Handler(BaseHTTPRequestHandler):
         cmd = payload.get("cmd", "")
 
         sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-        sock.sendto(cmd.encode(), (self.rover_ip, 5005))
+        sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+        sock.sendto(cmd.encode(), ("192.168.0.94", 5005))
         sock.close()
         return self._ok("Sent")
 
